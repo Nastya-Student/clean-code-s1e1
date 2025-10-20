@@ -12,3 +12,5 @@
 - The appearance of the application has not been changed.
 - Alternate text is present for all necessary images.
 - The delete button animation works.
+
+[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
