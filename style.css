@@ -10,10 +10,10 @@ body {
   display: block;
   text-align: right;
 }
-.header img {
+.header__img {
   width: 100%;
 }
-.more-info-link {
+.header__link {
   font-family: fantasy, cursive;
 }
 
@@ -27,12 +27,14 @@ body {
   width: 500px;
   margin: 0 auto 0;
 }
-.task {
+.new-task__input,
+.task-list__input,
+.task-list__label {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
-.new-task-wrapper {
+.new-task__wrapper {
   display: flex;
 }
 ul {
@@ -121,12 +123,12 @@ li > label {
 li >  input[type="text"] {
   width: 226px;
 }
-.delete img {
+.task-list__delete-img {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
-.delete img:hover {
+.task-list__delete-img:hover {
   transform: rotateZ(0);
 }
 
